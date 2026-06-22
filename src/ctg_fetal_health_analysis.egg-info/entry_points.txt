@@ -1,0 +1,2 @@
+[console_scripts]
+ctg-analysis = ctg_analysis.pipeline:main

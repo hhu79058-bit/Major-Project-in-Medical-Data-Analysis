@@ -1,5 +1,7 @@
 # CTG Fetal Health Analysis Implementation Plan
 
+> **状态说明（2026-06-23）：** 用户随后明确要求取消 TDD，改按普通课程大作业流程执行。本文件保留为早期规划记录，不再作为当前运行说明。实际安装、运行和交付方式以仓库根目录 `README.md` 为准。
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** 构建一个可复现、可测试的 Python 分析项目，从 UCI CTG 数据生成统计分析、三分类模型评估、模型解释和课程报告素材。

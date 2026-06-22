@@ -1,0 +1,39 @@
+{
+  "dataset": "UCI Cardiotocography, dataset 193",
+  "source_url": "https://archive.ics.uci.edu/dataset/193/cardiotocography",
+  "quality": {
+    "samples": 2126,
+    "features": 21,
+    "missing_values": 0,
+    "duplicate_rows": 12,
+    "class_counts": {
+      "1": 1655,
+      "2": 295,
+      "3": 176
+    }
+  },
+  "regression_features": [
+    "DP",
+    "ASTV",
+    "ALTV",
+    "AC",
+    "MSTV",
+    "Mode",
+    "LB",
+    "Variance",
+    "UC"
+  ],
+  "random_seed": 20260623,
+  "test_size": 0.2,
+  "cross_validation_folds": 5,
+  "best_model": "gradient_boosting",
+  "weighting": "unweighted",
+  "test_metrics": {
+    "accuracy": 0.9507042253521126,
+    "balanced_accuracy": 0.8883164619738032,
+    "macro_f1": 0.9150858502102284,
+    "macro_auc_ovr": 0.9836244562476814
+  },
+  "python_version": "3.13.9",
+  "scikit_learn_version": "1.8.0"
+}
