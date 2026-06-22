@@ -28,9 +28,15 @@ ctg-analysis --download
 ctg-analysis
 ```
 
+运行总测试：
+
+```powershell
+python -m pip install -e ".[dev]"
+python -m pytest -q
+```
+
 主要结果写入 `outputs/tables/`、`outputs/figures/`、`outputs/models/` 和 `outputs/analysis_summary.md`。
 
 ## 研究边界
 
 本项目用于课程学习。模型结果不构成临床诊断依据，统计关联也不代表因果关系。
-
